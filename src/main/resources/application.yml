@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  ##项目名
+  application:
+    name: StudyAiAssitant
+  ##配置ai
+  ai:
+    dashscope:
+      chat:
+        options:
+          model:  qwen-plus
+  profiles:
+    active: local

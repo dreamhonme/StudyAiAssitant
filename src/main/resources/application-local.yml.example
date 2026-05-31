@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: StudyAiAssitant
+  ai:
+    dashscope:
+      api-key: YOUR_API_KEY_HERE
+      chat:
+        options:
+          model: qwen-plus
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: YOUR_REDIS_PASSWORD_HERE
+
+logging:
+  level:
+    root: INFO
+    org.self.studyaiassitant: DEBUG
